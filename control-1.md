@@ -38,7 +38,7 @@ You would also need to know how PHP works. You need to know OOP to get the most 
 
 ## Installation
 
-You will use [this repository](https://github.com/deozza/php-framework/), at the branch `step-10-lib` as a base.
+You will use [this repository](https://github.com/deozza/php-framework-dm-eemi-2025), at the branch `main` as a base.
 
 In order to install the project, click on this button on the page to fork it :
 
